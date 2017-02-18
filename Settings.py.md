@@ -81,11 +81,13 @@ INPUT:                   | RUNTIME:                  | OUTPUT:
                          
 ```
 ## NOTES
-
+**On x, y, and z**
 - The `NAMES` of `x`, `y`, and `z` are overloaded
     - In `INPUT`, they define the origin of the full request in source voxels.
     - In `RUNTIME`, they set a number of `block-size` offsets of a tile from the origin.
     - In `OUTPUT`, they give the full-size source dimensions in source voxels.
+
+**On block-size, and resolution**
 - The `block-size` defines the maximum output voxels for a given tile.
 - The concept of `resolution`, scale, or zoom-level takes two forms here.
     - `INPUT.RESOLUTION.ALL` should apply to x and y, but not to z
