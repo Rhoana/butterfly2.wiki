@@ -76,6 +76,7 @@ INPUT:                   | RUNTIME:                  | OUTPUT:
 ## NOTES
 
 - The `NAMES` of `x`, `y`, and `z` are overloaded
-    - In `INPUT`, they define the origin of the full request in voxels.
+    - In `INPUT`, they define the origin of the full request in source voxels.
     - In `RUNTIME`, they list `block-size` offsets of a tile from the origin.
-    - In `OUTPUT`, they give the maximum source dimensions in voxels.
+    - In `OUTPUT`, they give the maximum source dimensions in source voxels.
+- The `block-size` defines the maximum output voxels loaded as a tile.
