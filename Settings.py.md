@@ -9,6 +9,11 @@ format is json
 '''
 ```
 - Keep in mind all `VALUE` initialize to 0 from `Settings.py`. 
+- Each structure also has several useful static lists of terms.
+    - Examples:
+        - `INPUT.METHODS.IMAGE_LIST == ['data','mask']`
+        - `RUNTIME.SCALE_LIST == ['x','y','z']`
+        - `OUTPUT.INFO_LIST == ['name','list','path']`
 - Here is the full structure with real `VALUE` for the three keywords:
 ```
 INPUT:                   | RUNTIME:                  | OUTPUT:               
