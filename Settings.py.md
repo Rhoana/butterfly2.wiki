@@ -8,8 +8,8 @@ print fmt.NAME , ' is ', fmt.VALUE
 format is zip
 '''
 ```
-- Keep in mind all values initialize to 0 from `Settings.py`. 
-- Here is the full structure with sensible values for the three keywords:
+- Keep in mind all `VALUE` initialize to 0 from `Settings.py`. 
+- Here is the full structure with real `VALUE` for the three keywords:
 ```
 INPUT:                   | RUNTIME:                  | OUTPUT:               
   DEPTH:                 |   DEPTH:                  |   INFO:               
