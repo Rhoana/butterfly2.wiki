@@ -1,5 +1,5 @@
+Three keyword structures `from Settings.py import *` help butterfly modules use the same words to modify `INPUT` requests, load tiles at `RUNTIME` and return text `OUTPUT`. 
 ```
-
 INPUT:                   | RUNTIME:                  | OUTPUT:               
   DEPTH:                 |   DEPTH:                  |   INFO:               
     NAME: depth          |     NAME: depth           |     LIST:             
