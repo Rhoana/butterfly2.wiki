@@ -87,3 +87,8 @@ INPUT:                   | RUNTIME:                  | OUTPUT:
     - In `RUNTIME`, they set a number of `block-size` offsets of a tile from the origin.
     - In `OUTPUT`, they give the full-size source dimensions in source voxels.
 - The `block-size` defines the maximum output voxels for a given tile.
+- The concept of `resolution`, scale, or zoom-level takes two forms here.
+    - `INPUT.RESOLUTION.ALL` should apply to x and y, but not to z
+        - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.ALL`
+        - Each `res` gives a number of times to halve the image resolution along an axis.
+    - `RUNTIME.TILE` has `SI`,`SJ`,and `SK` such that `RUNTIME.TILE.SI == 2**INPUT.RESOLUTION.X `
