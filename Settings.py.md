@@ -14,7 +14,7 @@ format is json
         - `INPUT.METHODS.IMAGE_LIST == ['data','mask']`
         - `RUNTIME.SCALE_LIST == ['x','y','z']`
         - `OUTPUT.INFO_LIST == ['name','list','path']`
-- Here is the value structure with examples for each `VALUE` in the keywords:
+- Here is the `VALUE` structure with examples for each `VALUE` in the keywords:
 ```
 INPUT:                   | RUNTIME:                  | OUTPUT:               
   DEPTH:                 |   DEPTH:                  |   INFO:               
