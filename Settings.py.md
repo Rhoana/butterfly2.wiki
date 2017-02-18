@@ -8,7 +8,8 @@ print fmt.NAME , ' is ', fmt.VALUE
 format is zip
 '''
 ```
-All values start as 0. Here is the full structure with sensible values for the three keywords:
+- Keep in mind all values initialize to 0. 
+- Here is the full structure with sensible values for the three keywords:
 ```
 INPUT:                   | RUNTIME:                  | OUTPUT:               
   DEPTH:                 |   DEPTH:                  |   INFO:               
