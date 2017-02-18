@@ -90,7 +90,7 @@ INPUT:                   | RUNTIME:                  | OUTPUT:
 - The concept of `resolution`, scale, or zoom-level takes two forms here.
     - `INPUT.RESOLUTION.ALL` should apply to x and y, but not to z
         - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.ALL`
-        - Each `res` gives a number of times to halve the image resolution along an axis.
+        - These give a number of times to halve the image resolution along an axis.
     - `RUNTIME.TILE` has `SI`,`SJ`,and `SK` such that:
         - `RUNTIME.TILE.SI == 2**INPUT.RESOLUTION.X `
         - `RUNTIME.TILE.SJ == 2**INPUT.RESOLUTION.Y `
