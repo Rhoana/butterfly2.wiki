@@ -4,9 +4,9 @@ Instances of these `INPUT`,`RUNTIME`, and `OUTPUT` classes begin in `RequestPars
 ```python
 fmt = iq.INPUT.IMAGE.FORMAT
 print fmt.NAME , ' is ', fmt.VALUE
-```
+'''
 format is zip
-```
+'''
 ```
 Here is the full structure of the three keywords:
 ```
