@@ -1,4 +1,4 @@
-Three keyword structures `from Settings.py import *` help butterfly layers share the same words to modify `INPUT` requests, load tiles at `RUNTIME` and return text `OUTPUT`. 
+Three keyword structures `from Settings.py import *` help butterfly layers share the same keywords when modifying `INPUT` requests, load tiles at `RUNTIME` and return text `OUTPUT`. 
 
 Instances of these `INPUT`,`RUNTIME`, and `OUTPUT` classes begin in `RequestParser.py` and `Query.py` subclasses. For example, an instance `Settings.INPUT()` as the `INPUT` attribute of `iq = InfoQuery()` allows the image format of `iq` to be read as: 
 ```python
