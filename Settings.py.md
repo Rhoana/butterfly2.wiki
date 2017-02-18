@@ -56,7 +56,7 @@ INPUT:                   | RUNTIME:                  | OUTPUT:
       NAME: id           |       VALUE: 2            |
       VALUE: 0           |     SJ:                   |
   RESOLUTION:            |       NAME: sj            |
-    ALL:                 |       VALUE: 2            |
+    XY:                  |       VALUE: 2            |
       NAME: resolution   |     SK:                   |
       VALUE: 1           |       NAME: sk            |
     X:                   |       VALUE: 1            |
@@ -92,8 +92,8 @@ INPUT:                   | RUNTIME:                  | OUTPUT:
 **On block-size, and resolution**
 - The `block-size` defines the maximum output voxels for a given tile.
 - The concept of `resolution`, scale, or zoom-level takes two forms here.
-    - `INPUT.RESOLUTION.ALL` should apply to x and y, but not to z
-        - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.ALL`
+    - `INPUT.RESOLUTION.XY` should apply to x and y, but not to z
+        - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.XY`
         - These give a number of times to halve the image resolution along an axis.
     - `RUNTIME.TILE` has `SI`,`SJ`,and `SK` such that:
         - `RUNTIME.TILE.SI == 2**INPUT.RESOLUTION.X `
