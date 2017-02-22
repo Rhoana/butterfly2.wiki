@@ -1,10 +1,10 @@
 ## Constructor Terms
-```
+```python
 from QueryLayer import *
 query = InfoQuery(**terms)
 ```
 The `terms` are of a simple `dict` with at least:
-```
+```python
 terms = {
     InfoQuery.INPUT.METHODS.NAME = __info__
 }
