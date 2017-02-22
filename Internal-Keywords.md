@@ -13,65 +13,126 @@ format is json
 - Here is the `VALUE` structure with all default `VALUE`:
 ```
 INPUT:                    | RUNTIME:                  | OUTPUT:                  
-  DEPTH:                  |   DEPTH:                  |   INFO:                  
-    NAME: depth           |     NAME: depth           |     CHANNEL:             
-  HEIGHT:                 |   HEIGHT:                 |       NAME: name         
-    NAME: height          |     NAME: height          |     LIST:                
-  IMAGE:                  |   IMAGE:                  |     - path               
-    FORMAT:               |     BLOCK:                |     - data-type          
-      LIST:               |       NAME: block-size    |     - list               
-      - png               |     LIST:                 |     - name               
-      - jpg               |     - source-type         |     - dimensions         
-      - tif               |     - block-size          |     NAMES:               
-      - bmp               |     SOURCE:               |       NAME: list         
-      - zip               |       LIST:               |     PATH:                
-      NAME: format        |       - hdf5              |       NAME: path         
-      VALUE: png          |       - tilespecs         |     SIZE:                
-    LIST:                 |       - mojo              |       LIST:              
-    - view                |       - regularimagestack |       - y                
-    - format              |       NAME: source-type   |       - x                
-    VIEW:                 |       VALUE: hdf5         |       - z                
-      LIST:               |   TILE:                   |       NAME: dimensions   
-      - grayscale         |     I:                    |       X:                 
-      - colormap          |       NAME: i             |         NAME: x          
-      - rgb               |     J:                    |       Y:                 
-      NAME: view          |       NAME: j             |         NAME: y          
-      VALUE: grayscale    |     K:                    |       Z:                 
-  INFO:                   |       NAME: k             |         NAME: z          
-    FORMAT:               |     LIST:                 |     TYPE:                
-      LIST:               |     - i                   |       NAME: data-type    
-      - json              |     - k                   |                          
-      - yaml              |     - j                   |                          
-      NAME: format        |     - sk                  |                          
-      VALUE: json         |     - sj                  |                          
-    ID:                   |     - si                  |                          
-      NAME: id            |     SI:                   |                          
-    LIST:                 |       NAME: si            |                          
-    - id                  |     SJ:                   |                          
-    - format              |       NAME: sj            |                          
-  RESOLUTION:             |     SK:                   |                          
-    LIST:                 |       NAME: sk            |                          
-    - y-res               |   WIDTH:                  |                          
-    - x-res               |     NAME: width           |                          
-    - z-res               |   X:                      |                          
-    - resolution          |     NAME: x               |                          
-    X:                    |   Y:                      |                          
-      NAME: x-res         |     NAME: y               |                          
-    XY:                   |   Z:                      |                          
-      NAME: resolution    |     NAME: z               |                          
+  FEATURES:               |   IMAGE:                  |   INFO:                  
+    BOOL_LIST:            |     BLOCK:                |     CHANNEL:             
+    - is_synapse          |       NAME: block-size    |       NAME: name         
+    - is_neuron           |     LIST:                 |     LIST:                
+    LABEL_LIST:           |     - source-type         |     - path               
+    - synapse_ids         |     - block-size          |     - data-type          
+    - neuron_ids          |     SOURCE:               |     - list               
+    LINK_LIST:            |       LIST:               |     - name               
+    - synapse_parent      |       - hdf5              |     - dimensions         
+    - neuron_children     |       - tilespecs         |     NAMES:               
+    LIST:                 |       - mojo              |       NAME: list         
+    - synapse_ids         |       - regularimagestack |     PATH:                
+    - neuron_ids          |       NAME: source-type   |       NAME: path         
+    - is_synapse          |       VALUE: hdf5         |     SIZE:                
+    - is_neuron           |   TILE:                   |       LIST:              
+    - synapse_keypoint    |     INSIDE:               |       - y                
+    - neuron_keypoint     |       I:                  |       - x                
+    - synapse_parent      |         NAME: i           |       - z                
+    - neuron_children     |       J:                  |       NAME: dimensions   
+    - voxel_list          |         NAME: j           |       X:                 
+    NAME: feature         |       K:                  |         NAME: x          
+    POINT_LIST:           |         NAME: k           |       Y:                 
+    - synapse_keypoint    |       LIST:               |         NAME: y          
+    - neuron_keypoint     |       - i                 |       Z:                 
+    VOXEL_LIST:           |       - k                 |         NAME: z          
+    - voxel_list          |       - j                 |     TYPE:                
+  GROUP_LIST:             |       - sk                |       NAME: data-type    
+  - experiment            |       - sj                |                          
+  - sample                |       - si                |                          
+  - dataset               |       SI:                 |                          
+  - channel               |         NAME: si          |                          
+  IMAGE:                  |       SJ:                 |                          
+    FORMAT:               |         NAME: sj          |                          
+      LIST:               |       SK:                 |                          
+      - png               |         NAME: sk          |                          
+      - jpg               |     OUTSIDE:              |                          
+      - tif               |       LIST:               |                          
+      - bmp               |       - y                 |                          
+      - zip               |       - x                 |                          
+      NAME: format        |       - z                 |                          
+      VALUE: png          |       X:                  |                          
+    LIST:                 |         NAME: x           |                          
+    - view                |       Y:                  |                          
+    - format              |         NAME: y           |                          
+    VIEW:                 |       Z:                  |                          
+      LIST:               |         NAME: z           |                          
+      - grayscale         |                           |                          
+      - colormap          |                           |                          
+      - rgb               |                           |                          
+      NAME: view          |                           |                          
+      VALUE: grayscale    |                           |                          
+  INFO:                   |                           |                          
+    FORMAT:               |                           |                          
+      LIST:               |                           |                          
+      - json              |                           |                          
+      - yaml              |                           |                          
+      NAME: format        |                           |                          
+      VALUE: json         |                           |                          
+    ID:                   |                           |                          
+      NAME: id            |                           |                          
+    LIST:                 |                           |                          
+    - id                  |                           |                          
+    - format              |                           |                          
+  METHODS:                |                           |                          
+    GROUP_LIST:           |                           |                          
+    - experiments         |                           |                          
+    - samples             |                           |                          
+    - datasets            |                           |                          
+    - channels            |                           |                          
+    IMAGE_LIST:           |                           |                          
+    - data                |                           |                          
+    - mask                |                           |                          
+    INFO_LIST:            |                           |                          
+    - channel_metadata    |                           |                          
+    - entity_feature      |                           |                          
+    LIST:                 |                           |                          
+    - data                |                           |                          
+    - mask                |                           |                          
+    - experiments         |                           |                          
+    - samples             |                           |                          
+    - datasets            |                           |                          
+    - channels            |                           |                          
+    - channel_metadata    |                           |                          
+    - entity_feature      |                           |                          
+    NAME: method          |                           |                          
+  POSITION:               |                           |                          
+    DEPTH:                |                           |                          
+      NAME: depth         |                           |                          
+    HEIGHT:               |                           |                          
+      NAME: height        |                           |                          
+    LIST:                 |                           |                          
+    - height              |                           |                          
+    - width               |                           |                          
+    - depth               |                           |                          
+    - y                   |                           |                          
+    - x                   |                           |                          
+    - z                   |                           |                          
+    WIDTH:                |                           |                          
+      NAME: width         |                           |                          
+    X:                    |                           |                          
+      NAME: x             |                           |                          
+    Y:                    |                           |                          
+      NAME: y             |                           |                          
+    Z:                    |                           |                          
+      NAME: z             |                           |                          
+  RESOLUTION:             |                           |                          
+    LIST:                 |                           |                          
+    - y-res               |                           |                          
+    - x-res               |                           |                          
+    - z-res               |                           |                          
+    - resolution          |                           |                          
+    X:                    |                           |                          
+      NAME: x-res         |                           |                          
+    XY:                   |                           |                          
+      NAME: resolution    |                           |                          
     Y:                    |                           |                          
       NAME: y-res         |                           |                          
     Z:                    |                           |                          
       NAME: z-res         |                           |                          
-  WIDTH:                  |                           |                          
-    NAME: width           |                           |                          
-  X:                      |                           |                          
-    NAME: x               |                           |                          
-  Y:                      |                           |                          
-    NAME: y               |                           |                          
-  Z:                      |                           |                          
-    NAME: z               |                           |                          
-                          |                           |                  
+                          |                           |                                 
 ```        
 ## NOTES
 **On x, y, and z**
