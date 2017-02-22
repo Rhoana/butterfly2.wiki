@@ -20,9 +20,9 @@ else:
 
 '''
 view the uint8 png with grayscale
+view the uint32 tif with grayscale
 Changed: view the uint16 jpg with colormap
 Changed: view the uint32 png with colormap
-view the uint32 tif with grayscale
 '''
 ```
 - Here are all three structures with all default `VALUE`:
