@@ -4,7 +4,7 @@ Three keyword structures `from Settings.py import *` help butterfly layers share
 
 The `RequestParser.py` and `Query.py` subclasses have instances of these `INPUT`,`RUNTIME`, and `OUTPUT` structures. You read and write attributes of a `DataQuery` instance like this: 
 ```python
-from QueryLayer import DataQuery
+from QueryLayer import *
 query = DataQuery(**terms)
 dtype = query.OUTPUT.INFO.TYPE
 img = query.INPUT.IMAGE
