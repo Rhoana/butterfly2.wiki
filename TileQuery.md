@@ -1,10 +1,10 @@
 ## Constructor Args
-```
+```python
 from QueryLayer import *
 query = TileQuery(*args)
 ```
 The `args` are of a simple `list` with at least:
-```
+```python
 args = [
     __query__,
     __xy_index__,
