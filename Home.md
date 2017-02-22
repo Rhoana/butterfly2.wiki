@@ -7,10 +7,10 @@
 
 - You'll first want to see [Keywords page](Keywords)
     - The Keyword Structures show which `NAMES` and `VALUES` all modules get and set.
-- For a layout of the `RequestHandler` subclasses, check back by the end of March.
+- For a layout of the `AccessLayer` subclasses, check back by the end of March.
     - `API` This fully-featured handler can prepare `InfoQuery` and `DataQuery`. 
     - `OCP` This more standard handler will prepare `DataQuery` like the API.
-- To get started check out the guides to each of the three `QueryLayer subclasses
+- To get started check out the guides to each of the three `QueryLayer` subclasses
     - `InfoQuery` (This takes dictionary requests. It's ready for a `DataQuery`)
     - `DataQuery` ([This takes volume requests](DataQuery). It's ready for many `TileQuery`)
     - `TileQuery` (This takes small requests. It's ready for the `ImageLayer`)
