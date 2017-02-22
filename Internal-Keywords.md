@@ -4,9 +4,9 @@ Three keyword structures `from Settings.py import *` help butterfly layers share
 
 The `RequestParser.py` and `Query.py` subclasses have instances of these `INPUT`,`RUNTIME`, and `OUTPUT` classes. As shown below, you can read and write to the `INPUT` attribute of any `query = DataQuery()` in a safe and standard way such as: 
 ```python
-type = query.OUTPUT.INFO.TYPE
+dtype = query.OUTPUT.INFO.TYPE
 fmt = query.INPUT.IMAGE.FORMAT
-if fmt.VALUE in fmt.COLOR_LIST and type.VALUE in type.ID_LIST:
+if fmt.VALUE in fmt.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     query.INPUT.IMAGE.VIEW = query.INPUT.IMAGE.VIEW.COLOR.NAME
 ```
 - Here are all three structures with all default `VALUE`:
