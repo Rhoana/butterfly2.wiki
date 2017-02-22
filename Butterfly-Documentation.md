@@ -18,5 +18,5 @@
     - For a layout of the `DataBaseLayer` subclasses, check back by 2017-03-15.
     - For a layout of the `CoreLayer`, check back by the end of March.
 
-0: https://github.com/microns-ariadne/ariadne-nda/blob/master/specs/finished.md#readme
-1: https://github.com/Rhoana/butterfly2/wiki/DataQuery
+[0]: https://github.com/microns-ariadne/ariadne-nda/blob/master/specs/finished.md#readme
+[1]: https://github.com/Rhoana/butterfly2/wiki/DataQuery
