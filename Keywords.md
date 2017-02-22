@@ -176,7 +176,7 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
 **On block-size and resolution**
 - The `block-size` defines the maximum output voxels for a given tile.
     - For all in `RUNTIME.SOURCE` except `mojo`, block size is arbitrary
-         - The `block-size` for all but `mojo` is to the shape of one image or slice.
+         - The `block-size` for all but `mojo` is the shape of one image or slice.
 - **The concept of `resolution`, scale, or zoom-level takes two forms here.**
     - `INPUT.RESOLUTION.XY` should apply to x and y, but not to z
         - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.XY`
