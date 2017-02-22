@@ -33,7 +33,7 @@ Changed: view the uint32 png with colormap
     - The `VALUE` keywords from `DataQuery` will always be a global default `VALUE`
 - `InfoQuery` and `TileQuery` work in much the same way
 
-## All structures
+## All Keyword Structures
 - Here are all three keywords structures with all default `VALUE`:
 ```
 INPUT:                       | RUNTIME:                     | OUTPUT:                     
