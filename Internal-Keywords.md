@@ -132,7 +132,7 @@ INPUT:                    | RUNTIME:                  | OUTPUT:
       NAME: y-res         |                           |                          
     Z:                    |                           |                          
       NAME: z-res         |                           |                          
-                          |                           |                                 
+                          |                           |                          
 ```        
 ## NOTES
 **On x, y, and z**
