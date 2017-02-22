@@ -1,4 +1,4 @@
-## Constructor
+## Constructor Terms
 ```
 from QueryLayer import *
 query = DataQuery(**terms)
