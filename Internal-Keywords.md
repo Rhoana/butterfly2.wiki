@@ -5,7 +5,7 @@ Three keyword structures `from Settings.py import *` help butterfly layers share
 The `RequestParser.py` and `Query.py` subclasses have instances of these `INPUT`,`RUNTIME`, and `OUTPUT` classes. As shown below, you can read the image format from the `INPUT` attribute of any `InfoQuery` as quickly as: 
 ```python
 fmt = InfoQuery().INPUT.IMAGE.FORMAT
-print fmt.NAME , ' is ', fmt.VALUE
+print fmt.NAME , 'is', fmt.VALUE
 '''
 format is json
 '''
