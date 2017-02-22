@@ -27,10 +27,11 @@ Changed: view the uint16 jpg with colormap
 Changed: view the uint32 png with colormap
 '''
 ```
-- For the needed `terms` for DataQuery, please see [non-link][]
+- For the needed `terms` for `DataQuery`, please see [non-link][]
 - You can always get static `NAME` and `LIST` keywords from `DataQuery`
     - You should only set or get `VALUE` keywords from `query = DataQuery(**terms)`
     - The `VALUE` keywords from `DataQuery` will always be a global default `VALUE`
+- `InfoQuery` and `TileQuery` work in much the same way
 
 ## All structures
 - Here are all three keywords structures with all default `VALUE`:
