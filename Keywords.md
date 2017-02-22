@@ -179,7 +179,7 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
     - `INPUT.RESOLUTION.XY` should apply to x and y, but not to z
         - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.XY`
         - These give a number of times to halve the image resolution along an axis.
-    - `RUNTIME.TILE` has `SI`,`SJ`,and `SK` such that:
-        - `RUNTIME.TILE.SI == 2**INPUT.RESOLUTION.X `
-        - `RUNTIME.TILE.SJ == 2**INPUT.RESOLUTION.Y `
-        - `RUNTIME.TILE.SK == 2**INPUT.RESOLUTION.Z `
+    - `RUNTIME.TILE.INSIDE` has `SI`,`SJ`,and `SK` such that:
+        - `RUNTIME.TILE.INSIDE.SI == 2**INPUT.RESOLUTION.X `
+        - `RUNTIME.TILE.INSIDE.SJ == 2**INPUT.RESOLUTION.Y `
+        - `RUNTIME.TILE.INSIDE.SK == 2**INPUT.RESOLUTION.Z `
