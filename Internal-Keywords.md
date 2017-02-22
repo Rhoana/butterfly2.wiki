@@ -11,7 +11,7 @@ dtype = query.OUTPUT.INFO.TYPE
 def show(c):
     print c, img.VIEW.NAME,'the', dtype.VALUE, img.FORMAT.VALUE, 'with', img.VIEW.VALUE
 
-# FORMATS that need color set to colormap to view other than single-byte TYPE
+# A FORMAT.VALUE that needs color uses COLOR.NAME to view TYPE.VALUE of large IDs
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
     show('Changed:')
