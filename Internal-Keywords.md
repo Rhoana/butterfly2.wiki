@@ -6,7 +6,8 @@ The `RequestParser.py` and `Query.py` subclasses have instances of these `INPUT`
 ```python
 img = query.INPUT.IMAGE
 dtype = query.OUTPUT.INFO.TYPE
-# FORMATS only shown in color must use VIEW.COLOR to show large TYPE values
+
+# FORMATS that need color set to colormap to view multi-byte TYPE
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
 # Describes results in below examples
