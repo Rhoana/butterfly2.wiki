@@ -6,8 +6,8 @@ The `RequestParser.py` and `Query.py` subclasses have instances of these `INPUT`
 ```python
 from Query import DataQuery
 query = DataQuery(**terms)
-img = query.INPUT.IMAGE
 dtype = query.OUTPUT.INFO.TYPE
+img = query.INPUT.IMAGE
 
 # For printing in a single line such as any of the four examples in block quote below
 def show(c):
