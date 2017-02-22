@@ -1,10 +1,10 @@
 ## Constructor Terms
-```
+```python
 from QueryLayer import *
 query = DataQuery(**terms)
 ```
 The `terms` are of a simple `dict` with at least:
-```
+```python
 terms = {
     DataQuery.INPUT.METHODS.NAME = __image__
 }
