@@ -1,16 +1,24 @@
-## Constructor Terms
+## Constructor Args
 ```
 from QueryLayer import *
-query = InfoQuery(**terms)
+query = TileQuery(*args)
 ```
-The `terms` are of a simple `dict` with at least:
+The `args` are of a simple `list` with at least:
 ```
-terms = {
-    InfoQuery.INPUT.METHODS.NAME = __info__
-}
+args = [
+    __query__,
+    __xy_index__,
+    __start__,
+    __end__
+]
 '''
 Where:
-    __info__ in InfoQuery.INPUT.METHODS.INFO_LIST
+    isinstance(__query__, DataQuery)
+    in_bounds = lambda bounds,arg: all(0 <= arg) and all(arg <= bounds) 
+    
+    in_bounds(__query__.tiled_bounds, np.array(__xy_index__))
+    in_bounds(__query__.blocksize, np.array(__start__))
+    in_bounds(__query__.blocksize, np.array(__end__))
 '''
 ```
 - For a list of all in INPUT.METHODS, see the [Keywords page](https://github.com/Rhoana/butterfly2/wiki/Keywords)
