@@ -13,11 +13,14 @@ show = lambda c: c, img.VIEW.NAME,'the', dtype.VALUE, img.FORMAT.VALUE, 'with', 
 # FORMATS that need color set to colormap to view multi-byte TYPE
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
+    print show('Changed:')
+else:
+    print show('')
 
 '''
 view the uint8 png with grayscale
-view the uint16 png with colormap
-view the uint32 png with colormap
+Changed: view the uint16 jpg with colormap
+Changed: view the uint32 png with colormap
 view the uint32 tif with grayscale
 '''
 ```
