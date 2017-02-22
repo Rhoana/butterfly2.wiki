@@ -12,58 +12,53 @@ format is json
 ```
 - Here is the `VALUE` structure with all default `VALUE`:
 ```
-INPUT:                    | OUTPUT:                   | RUNTIME:                 
-  DEPTH:                  |   INFO:                   |   DEPTH:                 
-    NAME: depth           |     ALL_LIST: []          |     NAME: depth          
-  HEIGHT:                 |     LIST:                 |   HEIGHT:                
-    NAME: height          |       NAME: list          |     NAME: height         
-  IMAGE:                  |     NAME:                 |   IMAGE:                 
-    ALL_LIST: []          |       NAME: name          |     ALL_LIST: []         
-    FORMAT:               |     PATH:                 |     BLOCK:               
-      ALL_LIST:           |       NAME: path          |       NAME: block-size   
-      - png               |     SIZE:                 |     PATH:                
-      - jpg               |       ALL_LIST: []        |       NAME: path         
-      - tif               |       NAME: dimensions    |     SOURCE:              
-      - bmp               |       X:                  |       ALL_LIST:          
-      - zip               |         NAME: x           |       - hdf5             
-      LIST:               |       Y:                  |       - tilespecs        
-      - png               |         NAME: y           |       - mojo             
-      - jpg               |       Z:                  |       - regularimagestack
-      - tif               |         NAME: z           |       LIST:              
-      - bmp               |     TYPE:                 |       - hdf5             
-      - zip               |       NAME: data-type     |       - tilespecs        
-      NAME: format        |                           |       - mojo             
-      VALUE: png          |                           |       - regularimagestack
-    VIEW:                 |                           |       NAME: source-type  
-      ALL_LIST:           |                           |       VALUE: hdf5        
-      - grayscale         |                           |   TILE:                  
-      - colormap          |                           |     ALL_LIST: []         
-      - rgb               |                           |     I:                   
-      LIST:               |                           |       NAME: i            
-      - grayscale         |                           |     J:                   
-      - colormap          |                           |       NAME: j            
-      - rgb               |                           |     K:                   
-      NAME: view          |                           |       NAME: k            
-      VALUE: grayscale    |                           |     SI:                  
-  INFO:                   |                           |       NAME: si           
-    ALL_LIST: []          |                           |     SJ:                  
-    FORMAT:               |                           |       NAME: sj           
-      ALL_LIST:           |                           |     SK:                  
-      - json              |                           |       NAME: sk           
-      - yaml              |                           |   WIDTH:                 
-      LIST:               |                           |     NAME: width          
-      - json              |                           |   X:                     
-      - yaml              |                           |     NAME: x              
-      NAME: format        |                           |   Y:                     
-      VALUE: json         |                           |     NAME: y              
-    ID:                   |                           |   Z:                     
-      NAME: id            |                           |     NAME: z              
-  RESOLUTION:             |                           |                          
-    ALL_LIST: []          |                           |                          
-    X:                    |                           |                          
-      NAME: x-res         |                           |                          
-    XY:                   |                           |                          
-      NAME: resolution    |                           |                          
+INPUT:                    | RUNTIME:                  | OUTPUT:                  
+  DEPTH:                  |   DEPTH:                  |   INFO:                  
+    NAME: depth           |     NAME: depth           |     CHANNEL:             
+  HEIGHT:                 |   HEIGHT:                 |       NAME: name         
+    NAME: height          |     NAME: height          |     LIST:                
+  IMAGE:                  |   IMAGE:                  |     - path               
+    FORMAT:               |     BLOCK:                |     - data-type          
+      LIST:               |       NAME: block-size    |     - list               
+      - png               |     LIST:                 |     - name               
+      - jpg               |     - source-type         |     - dimensions         
+      - tif               |     - block-size          |     NAMES:               
+      - bmp               |     SOURCE:               |       NAME: list         
+      - zip               |       LIST:               |     PATH:                
+      NAME: format        |       - hdf5              |       NAME: path         
+      VALUE: png          |       - tilespecs         |     SIZE:                
+    LIST:                 |       - mojo              |       LIST:              
+    - view                |       - regularimagestack |       - y                
+    - format              |       NAME: source-type   |       - x                
+    VIEW:                 |       VALUE: hdf5         |       - z                
+      LIST:               |   TILE:                   |       NAME: dimensions   
+      - grayscale         |     I:                    |       X:                 
+      - colormap          |       NAME: i             |         NAME: x          
+      - rgb               |     J:                    |       Y:                 
+      NAME: view          |       NAME: j             |         NAME: y          
+      VALUE: grayscale    |     K:                    |       Z:                 
+  INFO:                   |       NAME: k             |         NAME: z          
+    FORMAT:               |     LIST:                 |     TYPE:                
+      LIST:               |     - i                   |       NAME: data-type    
+      - json              |     - k                   |                          
+      - yaml              |     - j                   |                          
+      NAME: format        |     - sk                  |                          
+      VALUE: json         |     - sj                  |                          
+    ID:                   |     - si                  |                          
+      NAME: id            |     SI:                   |                          
+    LIST:                 |       NAME: si            |                          
+    - id                  |     SJ:                   |                          
+    - format              |       NAME: sj            |                          
+  RESOLUTION:             |     SK:                   |                          
+    LIST:                 |       NAME: sk            |                          
+    - y-res               |   WIDTH:                  |                          
+    - x-res               |     NAME: width           |                          
+    - z-res               |   X:                      |                          
+    - resolution          |     NAME: x               |                          
+    X:                    |   Y:                      |                          
+      NAME: x-res         |     NAME: y               |                          
+    XY:                   |   Z:                      |                          
+      NAME: resolution    |     NAME: z               |                          
     Y:                    |                           |                          
       NAME: y-res         |                           |                          
     Z:                    |                           |                          
@@ -76,8 +71,8 @@ INPUT:                    | OUTPUT:                   | RUNTIME:
     NAME: y               |                           |                          
   Z:                      |                           |                          
     NAME: z               |                           |                          
-                          |                           |                                  
-```
+                          |                           |                  
+```        
 ## NOTES
 **On x, y, and z**
 - The `NAMES` of `x`, `y`, and `z` are overloaded
