@@ -6,7 +6,7 @@ The `RequestParser.py` and `Query.py` subclasses have instances of these `INPUT`
 ```python
 dtype = query.OUTPUT.INFO.TYPE
 fmt = query.INPUT.IMAGE.FORMAT
-# FORMATS always in color must use a colormap to show large TYPE values
+# FORMATS always in color must use a VIEW.COLOR to show large TYPE values
 if fmt.VALUE in fmt.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     query.INPUT.IMAGE.VIEW = query.INPUT.IMAGE.VIEW.COLOR.NAME
 ```
