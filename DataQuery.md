@@ -8,8 +8,8 @@ The `terms` are of a simple `dict` with at least:
 {
     DataQuery.INPUT.METHODS.NAME = __data__
 }
-```
+'''
 Where:
     __data__ in DataQuery.INPUT.METHODS.IMAGE_LIST
-```
+'''
 ```
