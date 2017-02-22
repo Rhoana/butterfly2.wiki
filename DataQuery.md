@@ -5,7 +5,7 @@ query = DataQuery(**terms)
 ```
 The `terms` are of a simple `dict` with at least:
 ```
-{
+terms = {
     DataQuery.INPUT.METHODS.NAME = __data__
 }
 '''
