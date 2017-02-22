@@ -13,3 +13,4 @@ Where:
     __data__ in DataQuery.INPUT.METHODS.IMAGE_LIST
 '''
 ```
+- For a list of all in INPUT.METHODS, see the [Keywords page]()
