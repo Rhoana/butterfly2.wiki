@@ -175,7 +175,7 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
 
 **On block-size, and resolution**
 - The `block-size` defines the maximum output voxels for a given tile.
-- The concept of `resolution`, scale, or zoom-level takes two forms here.
+- **The concept of `resolution`, scale, or zoom-level takes two forms here.**
     - `INPUT.RESOLUTION.XY` should apply to x and y, but not to z
         - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.XY`
         - These give a number of times to halve the image resolution along an axis.
