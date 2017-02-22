@@ -27,6 +27,9 @@ Changed: view the uint16 jpg with colormap
 Changed: view the uint32 png with colormap
 '''
 ```
+## Notes
+- For the needed `terms` for DataQuery, please see [non-link][]
+
 - Here are all three structures with all default `VALUE`:
 ```
 INPUT:                       | RUNTIME:                     | OUTPUT:                     
