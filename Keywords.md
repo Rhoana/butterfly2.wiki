@@ -170,7 +170,7 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
 **On x, y, and z**
 - The `NAMES` of `x`, `y`, and `z` are overloaded
     - In `INPUT.POSITION`, they define the origin of the full request in source voxels.
-    - In `RUNTIME.TILE.OUTSIDE`, they set a number of `block-size` offsets of a tile from the origin.
+    - In `RUNTIME.TILE.OUTSIDE`, they count `block-size` offsets of a tile from the origin.
     - In `OUTPUT.SIZE`, they give the full-size source dimensions in source voxels.
 
 **On block-size, and resolution**
