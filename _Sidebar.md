@@ -11,6 +11,14 @@
         - [InfoQuery][2.2.0]
         - [DataQuery][2.2.1]
         - [TileQuery][2.2.2]
+    - ImageLayer
+        - HDF5
+    - DatabaseLayer
+        - Mongo
+    - CoreLayer
+        - Core
+        - CacheSource
+        - CacheTile
 
 [0]: Home
 [1.0]: https://github.com/microns-ariadne/ariadne-nda/blob/master/specs/finished.md#readme
