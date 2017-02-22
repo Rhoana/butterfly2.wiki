@@ -11,11 +11,12 @@ dtype = query.OUTPUT.INFO.TYPE
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
 
-# Describes results in a single line such as any of the three examples below
+# Describes results in a single line such as any of the four examples below
 print img.VIEW.NAME, 'the', dtype.VALUE, img.FORMAT.VALUE, 'with', img.VIEW.VALUE
 '''
 view the uint8 png with grayscale
 view the uint16 png with colormap
+view the uint32 png with colormap
 view the uint32 tif with grayscale
 '''
 ```
