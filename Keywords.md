@@ -30,7 +30,7 @@ Changed: view the uint32 png with colormap
 - For the needed `terms` for DataQuery, please see [non-link][]
 
 ## All structures
-- Here are all three structures with all default `VALUE`:
+- Here are all three keywords structures with all default `VALUE`:
 ```
 INPUT:                       | RUNTIME:                     | OUTPUT:                     
   FEATURES:                  |   IMAGE:                     |   INFO:                     
