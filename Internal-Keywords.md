@@ -9,6 +9,7 @@ img = query.INPUT.IMAGE
 # FORMATS only shown in color must use VIEW.COLOR to show large TYPE values
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
+# Describes results in below examples
 print img.VIEW.NAME, 'the', dtype.VALUE, img.FORMAT.VALUE, 'with', img.VIEW.VALUE
     ```
     view the uin16 png with colormap
