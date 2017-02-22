@@ -4,17 +4,16 @@ Three keyword structures `from Settings.py import *` help butterfly layers share
 
 The `RequestParser.py` and `Query.py` subclasses have instances of these `INPUT`,`RUNTIME`, and `OUTPUT` structures. You read and write attributes of a `query = DataQuery()` like this: 
 ```python
-changed = ''
 img = query.INPUT.IMAGE
 dtype = query.OUTPUT.INFO.TYPE
+
+# For printing in a single line such as any of the four examples in block quote below
+show = lambda c: c, img.VIEW.NAME,'the', dtype.VALUE, img.FORMAT.VALUE, 'with', img.VIEW.VALUE
 
 # FORMATS that need color set to colormap to view multi-byte TYPE
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
-    changed = 'Changed:'
 
-# Describes results in a single line such as any of the four examples below
-print changed,img.VIEW.NAME,'the',dtype.VALUE,img.FORMAT.VALUE,'with',img.VIEW.VALUE
 '''
 view the uint8 png with grayscale
 view the uint16 png with colormap
