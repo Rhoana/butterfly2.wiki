@@ -6,7 +6,7 @@
 ## For Developers of the Server
 
 - You'll first want to see [Keywords page](Keywords)
-    - The Keyword Structures show which `NAMES` and `VALUES` all modules can get and set.
+    - The Keyword Structures show which `NAMES` and `VALUES` all modules get and set.
 - For a layout of the `RequestHandler` subclasses, check back by the end of March.
     - `API` This fully-featured handler can prepare `InfoQuery` and `DataQuery`. 
     - `OCP` This more standard handler will prepare `DataQuery` like the API.
