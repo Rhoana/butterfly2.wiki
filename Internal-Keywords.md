@@ -8,14 +8,15 @@ img = query.INPUT.IMAGE
 dtype = query.OUTPUT.INFO.TYPE
 
 # For printing in a single line such as any of the four examples in block quote below
-show = lambda c: c, img.VIEW.NAME,'the', dtype.VALUE, img.FORMAT.VALUE, 'with', img.VIEW.VALUE
+def show(c):
+    print c, img.VIEW.NAME,'the', dtype.VALUE, img.FORMAT.VALUE, 'with', img.VIEW.VALUE
 
 # FORMATS that need color set to colormap to view multi-byte TYPE
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
-    print show('Changed:')
+    show('Changed:')
 else:
-    print show('')
+    show('')
 
 '''
 view the uint8 png with grayscale
