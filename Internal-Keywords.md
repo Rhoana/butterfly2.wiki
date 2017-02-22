@@ -10,11 +10,14 @@ dtype = query.OUTPUT.INFO.TYPE
 # FORMATS that need color set to colormap to view multi-byte TYPE
 if img.FORMAT.VALUE in img.FORMAT.COLOR_LIST and dtype.VALUE in dtype.ID_LIST:
     img.VIEW.VALUE = img.VIEW.COLOR.NAME
+
 # Describes results in below examples
 print img.VIEW.NAME, 'the', dtype.VALUE, img.FORMAT.VALUE, 'with', img.VIEW.VALUE
-    ```
-    view the uin16 png with colormap
-    ```
+```
+view the uin8 png with grayscale
+view the uin16 png with colormap
+view the uin32 tif with grayscale
+```
 ```
 - Here are all three structures with all default `VALUE`:
 ```
