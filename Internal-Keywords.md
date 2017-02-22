@@ -10,12 +10,6 @@ print fmt.NAME , ' is ', fmt.VALUE
 format is json
 '''
 ```
-- Keep in mind all `VALUE` initialize to 0 from `Settings.py`. 
-- Each structure also has several useful `NAME` lists.
-    - Examples:
-        - `INPUT.METHODS.IMAGE_LIST == ['data','mask']`
-        - `RUNTIME.SCALE_LIST == ['x','y','z']`
-        - `OUTPUT.INFO_LIST == ['name','list','path']`
 - Here is the `VALUE` structure with all default `VALUE`:
 ```
 INPUT:                    | OUTPUT:                   | RUNTIME:                 
