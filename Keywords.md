@@ -63,33 +63,48 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
     - neuron_keypoint        |       - i                    |       Z:                    
     VOXEL_LIST:              |       - k                    |         NAME: z             
     - voxel_list             |       - j                    |     TYPE:                   
-  GROUP:                     |       - sk                   |       NAME: data-type       
-    LIST:                    |       - sj                   |                             
-    - experiment             |       - si                   |                             
-    - sample                 |       SI:                    |                             
-    - dataset                |         NAME: si             |                             
-    - channel                |       SJ:                    |                             
-  IMAGE:                     |         NAME: sj             |                             
-    FORMAT:                  |       SK:                    |                             
-      LIST:                  |         NAME: sk             |                             
-      - zip                  |     OUTSIDE:                 |                             
-      - png                  |       LIST:                  |                             
-      - jpg                  |       - y                    |                             
-      - tif                  |       - x                    |                             
-      - bmp                  |       - z                    |                             
-      NAME: format           |       X:                     |                             
-      VALUE: png             |         NAME: x              |                             
-      ZIP_LIST:              |       Y:                     |                             
-      - zip                  |         NAME: y              |                             
-    LIST:                    |       Z:                     |                             
-    - view                   |         NAME: z              |                             
+  GROUP:                     |       - sk                   |       ID_LIST:              
+    LIST:                    |       - sj                   |       - uint16              
+    - experiment             |       - si                   |       - uint32              
+    - sample                 |       SI:                    |       LIST:                 
+    - dataset                |         NAME: si             |       - uint16              
+    - channel                |       SJ:                    |       - uint32              
+    NAME: name               |         NAME: sj             |       - uint8               
+  IMAGE:                     |       SK:                    |       - float32             
+    FORMAT:                  |         NAME: sk             |       NAME: data-type       
+      COLOR_LIST:            |     OUTSIDE:                 |       RAW_LIST:             
+      - png                  |       LIST:                  |       - uint8               
+      - jpg                  |       - y                    |       - float32             
+      - bmp                  |       - x                    |       VALUE: uint8          
+      LIST:                  |       - z                    |                             
+      - zip                  |       X:                     |                             
+      - png                  |         NAME: x              |                             
+      - jpg                  |       Y:                     |                             
+      - bmp                  |         NAME: y              |                             
+      - tif                  |       Z:                     |                             
+      - tiff                 |         NAME: z              |                             
+      NAME: format           |                              |                             
+      TIF_LIST:              |                              |                             
+      - tif                  |                              |                             
+      - tiff                 |                              |                             
+      VALUE: png             |                              |                             
+      ZIP_LIST:              |                              |                             
+      - zip                  |                              |                             
+    LIST:                    |                              |                             
+    - view                   |                              |                             
     - format                 |                              |                             
     VIEW:                    |                              |                             
+      COLOR:                 |                              |                             
+        NAME: colormap       |                              |                             
+      GRAY:                  |                              |                             
+        NAME: grayscale      |                              |                             
       LIST:                  |                              |                             
-      - grayscale            |                              |                             
       - colormap             |                              |                             
+      - grayscale            |                              |                             
       - rgb                  |                              |                             
       NAME: view             |                              |                             
+      RGB:                   |                              |                             
+        NAME: rgb            |                              |                             
       VALUE: grayscale       |                              |                             
   INFO:                      |                              |                             
     FORMAT:                  |                              |                             
@@ -160,11 +175,12 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
       NAME: x-res            |                              |                             
     XY:                      |                              |                             
       NAME: resolution       |                              |                             
+      VALUE: 0               |                              |                             
     Y:                       |                              |                             
       NAME: y-res            |                              |                             
     Z:                       |                              |                             
       NAME: z-res            |                              |                             
-                             |                              |                                                  
+                             |                              |                                                                      
 ```        
 ## NOTES
 **On x, y, and z**
