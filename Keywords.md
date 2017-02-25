@@ -39,50 +39,50 @@ Changed: view the uint32 png with colormap
 INPUT:                       | RUNTIME:                     | OUTPUT:                     
   FEATURES:                  |   IMAGE:                     |   INFO:                     
     BOOL_LIST:               |     BLOCK:                   |     CHANNEL:                
-    - is_synapse             |       NAME: block-size       |       NAME: name            
-    - is_neuron              |     LIST:                    |     LIST:                   
-    LABEL_LIST:              |     - source-type            |     - path                  
-    - synapse_ids            |     - block-size             |     - data-type             
-    - neuron_ids             |     SOURCE:                  |     - list                  
-    LINK_LIST:               |       LIST:                  |     - name                  
-    - synapse_parent         |       - hdf5                 |     - dimensions            
-    - neuron_children        |       - tilespecs            |     NAMES:                  
-    LIST:                    |       - mojo                 |       NAME: list            
-    - synapse_ids            |       - regularimagestack    |     PATH:                   
-    - neuron_ids             |       NAME: source-type      |       NAME: path            
-    - is_synapse             |       VALUE: hdf5            |     SIZE:                   
-    - is_neuron              |   TILE:                      |       LIST:                 
-    - synapse_keypoint       |     INSIDE:                  |       - y                   
-    - neuron_keypoint        |       I:                     |       - x                   
-    - synapse_parent         |         NAME: i              |       - z                   
-    - neuron_children        |       J:                     |       NAME: dimensions      
-    - voxel_list             |         NAME: j              |       X:                    
-    NAME: feature            |       K:                     |         NAME: x             
-    POINT_LIST:              |         NAME: k              |       Y:                    
-    - synapse_keypoint       |       LIST:                  |         NAME: y             
-    - neuron_keypoint        |       - i                    |       Z:                    
-    VOXEL_LIST:              |       - k                    |         NAME: z             
-    - voxel_list             |       - j                    |     TYPE:                   
-  GROUP:                     |       - sk                   |       ID_LIST:              
-    LIST:                    |       - sj                   |       - uint16              
-    - experiment             |       - si                   |       - uint32              
-    - sample                 |       SI:                    |       LIST:                 
-    - dataset                |         NAME: si             |       - uint16              
-    - channel                |       SJ:                    |       - uint32              
-    NAME: name               |         NAME: sj             |       - uint8               
-  IMAGE:                     |       SK:                    |       - float32             
-    FORMAT:                  |         NAME: sk             |       NAME: data-type       
-      COLOR_LIST:            |     OUTSIDE:                 |       RAW_LIST:             
-      - png                  |       LIST:                  |       - uint8               
-      - jpg                  |       - y                    |       - float32             
-      - bmp                  |       - x                    |       VALUE: uint8          
-      LIST:                  |       - z                    |                             
-      - zip                  |       X:                     |                             
-      - png                  |         NAME: x              |                             
-      - jpg                  |       Y:                     |                             
-      - bmp                  |         NAME: y              |                             
-      - tif                  |       Z:                     |                             
-      - tiff                 |         NAME: z              |                             
+    - is_synapse             |       LIST:                  |       NAME: name            
+    - is_neuron              |       - 1                    |     LIST:                   
+    LABEL_LIST:              |       - 512                  |     - path                  
+    - synapse_ids            |       NAME: block-size       |     - data-type             
+    - neuron_ids             |       VALUE:                 |     - list                  
+    LINK_LIST:               |       - 1                    |     - name                  
+    - synapse_parent         |       - 512                  |     - dimensions            
+    - neuron_children        |       - 512                  |     NAMES:                  
+    LIST:                    |     LIST:                    |       NAME: list            
+    - synapse_ids            |     - source-type            |     PATH:                   
+    - neuron_ids             |     - block-size             |       NAME: path            
+    - is_synapse             |     SOURCE:                  |     SIZE:                   
+    - is_neuron              |       LIST:                  |       LIST:                 
+    - synapse_keypoint       |       - hdf5                 |       - y                   
+    - neuron_keypoint        |       - tilespecs            |       - x                   
+    - synapse_parent         |       - mojo                 |       - z                   
+    - neuron_children        |       - regularimagestack    |       NAME: dimensions      
+    - voxel_list             |       NAME: source-type      |       X:                    
+    NAME: feature            |       VALUE: hdf5            |         NAME: x             
+    POINT_LIST:              |   TILE:                      |       Y:                    
+    - synapse_keypoint       |     KJI:                     |         NAME: y             
+    - neuron_keypoint        |       NAME: kji              |       Z:                    
+    VOXEL_LIST:              |     LIST:                    |         NAME: z             
+    - voxel_list             |     - kji                    |     TYPE:                   
+  GROUP:                     |     - zyx                    |       ID_LIST:              
+    LIST:                    |     - scales                 |       - uint16              
+    - experiment             |     SCALES:                  |       - uint32              
+    - sample                 |       NAME: scales           |       LIST:                 
+    - dataset                |     ZYX:                     |       - uint16              
+    - channel                |       NAME: zyx              |       - uint32              
+    NAME: name               |                              |       - uint8               
+  IMAGE:                     |                              |       - float32             
+    FORMAT:                  |                              |       NAME: data-type       
+      COLOR_LIST:            |                              |       RAW_LIST:             
+      - png                  |                              |       - uint8               
+      - jpg                  |                              |       - float32             
+      - bmp                  |                              |       VALUE: uint8          
+      LIST:                  |                              |                             
+      - zip                  |                              |                             
+      - png                  |                              |                             
+      - jpg                  |                              |                             
+      - bmp                  |                              |                             
+      - tif                  |                              |                             
+      - tiff                 |                              |                             
       NAME: format           |                              |                             
       TIF_LIST:              |                              |                             
       - tif                  |                              |                             
@@ -180,7 +180,7 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
       NAME: y-res            |                              |                             
     Z:                       |                              |                             
       NAME: z-res            |                              |                             
-                             |                              |                                                                      
+                             |                              |                                                                                       
 ```        
 ## NOTES
 **On x, y, and z**
