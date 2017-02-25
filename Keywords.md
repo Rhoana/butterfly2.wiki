@@ -198,5 +198,5 @@ INPUT:                       | RUNTIME:                     | OUTPUT:
         - Other members of `INPUT.RESOLUTION` overrule `INPUT.RESOLUTION.XY`
         - These give a number of times to halve the image resolution along an axis.
     - `RUNTIME.TILE` has `SCALES` such that:
-        - `RUNTIME.TILE.SCALES.VALUE == map(lambda r: 2**getattr(INPUT.RESOLUTION,r),'ZYX')`
+        - `RUNTIME.TILE.SCALES.VALUE == map(lambda r: 2**getattr(INPUT.RESOLUTION,r).VALUE,'ZYX')`
         - Or, in pseudocode `RUNTIME.TILE.SCALES = 2**INPUT.RESOLUTION`
